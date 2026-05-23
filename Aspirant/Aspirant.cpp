@@ -6,3 +6,9 @@ void Aspirant::show() const {
 	Student::show();
 	cout << "Subject of Exam: " << themaOfExam << endl;
 }
+void Aspirant::setThemaOfExam(string t) {
+	themaOfExam = t;
+}
+string Aspirant::getThemaOfExam() {
+	return themaOfExam;
+}

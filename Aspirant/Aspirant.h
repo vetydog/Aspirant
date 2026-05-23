@@ -8,6 +8,8 @@ class Aspirant :
 public:
     Aspirant();
     Aspirant(string fn, string ln, string ftn, int d, int m, int y, string t);
+    void setThemaOfExam(string t);
+    string getThemaOfExam();
     void show() const;
 };
 
